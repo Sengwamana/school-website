@@ -1,8 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is the World Mission High School website and internal portal project.
+
+For the full project explanation from setup to modules, dashboards, data flow, and next steps, read [PROJECT_GUIDE.md](d:/Advanced%20Real%20World%20Project/School%20Website/school-website/PROJECT_GUIDE.md).
 
 ## Getting Started
 
-First, run the development server:
+Run the development server:
 
 ```bash
 npm run dev
